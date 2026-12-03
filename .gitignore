@@ -1,0 +1,54 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Raw datasets
+data/
+dataset/
+datasets/
+MELD.Raw/
+
+# Preprocessed datasets
+preprocessed/
+
+# Extracted BERT features
+features/
+
+# Large model files
+*.safetensors
+*.bin
+*.npy
+*.npz
+
+# Optimizer and temporary checkpoints
+checkpoints/last_model.pth
+checkpoints/epoch_*.pth
+
+# Private conversation history
+results/conversation_*.json
+
+# Individual dataset predictions
+results/test_predictions.csv
+results/misclassified_predictions.csv
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# System files
+.DS_Store
+Thumbs.db

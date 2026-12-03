@@ -1,0 +1,30 @@
+{
+    "model": "SpeakerAwareGRU",
+    "best_epoch": 5,
+    "total_test_utterances": 2610,
+    "validation_metrics": {
+        "accuracy": 0.5302073940486925,
+        "macro_f1": 0.4212353353602626,
+        "weighted_f1": 0.5556047569526853,
+        "loss": 1.4727119526049859
+    },
+    "test_metrics": {
+        "test_loss": 1.4527920430969985,
+        "accuracy": 0.5283524904214559,
+        "macro_precision": 0.4254464953984463,
+        "macro_recall": 0.4735433166463783,
+        "macro_f1": 0.41049436040366777,
+        "weighted_precision": 0.6450703227696841,
+        "weighted_recall": 0.5283524904214559,
+        "weighted_f1": 0.565534776378617,
+        "micro_f1": 0.5283524904214559
+    },
+    "baseline_metrics": {
+        "majority_emotion": "neutral",
+        "accuracy": 0.4812260536398467,
+        "macro_f1": 0.0928238858916562,
+        "weighted_f1": 0.3126849060381001
+    },
+    "weighted_f1_improvement": 0.2528498703405169,
+    "macro_f1_improvement": 0.3176704745120116
+}
